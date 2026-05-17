@@ -67,23 +67,6 @@ python douyin_control.py
 | `gesture-guide.md` | 7 种手势的动作要点和故障排查 |
 | `environment.yml` | conda 环境配置 |
 
-## 关键配置
-
-编辑 `douyin_control.py` 顶部常量：
-
-| 参数 | 默认值 | 说明 |
-|---|---|---|
-| `CAMERA_ID` | 0 | 摄像头索引 |
-| `CAMERA_WIDTH / CAMERA_HEIGHT` | 1280×720 | 采集分辨率 |
-| `MIN_DETECTION_CONFIDENCE` | 0.7 | MediaPipe 检测置信度 |
-| `MIN_TRACKING_CONFIDENCE` | 0.7 | MediaPipe 跟踪置信度 |
-| `ACTION_COOLDOWN` | 0.8 | 连续动作冷却间隔（秒） |
-| `MIN_HAND_SPAN_RATIO` | 0.18 | 手部跨度占画面比例下限 |
-| `DIRECTION_THRESHOLD` | 0.06 | 指向向量最小幅度 |
-| `DIRECTION_RATIO` | 0.5 | 方向分量比率阈值（≈±60° 容差） |
-| `THUMBS_UP_RATIO` | 0.95 | 点赞手势向上分量比率（≈±18° 容差） |
-| `DOUYIN_WINDOW_KEYWORDS` | `["抖音", "Douyin", "douyin"]` | 抖音窗口匹配关键词 |
-
 ## 架构
 
 系统采用"识别－动作"两层解耦：
